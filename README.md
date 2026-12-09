@@ -14,6 +14,8 @@ Scaled a multi-tenant IIoT platform from 0 to 8 tenants / 19 production gateways
 
 ## 📌 Featured
 - [aws-iot-live-pipeline](https://github.com/EA000123/aws-iot-live-pipeline): real machine → AWS live dashboard
+- [iot-security-checklist](https://github.com/EA000123/iot-security-checklist): ISA/IEC 62443 mapped to AWS IoT hardening
+- [My-Portfolio](https://ea000123.github.io/My-Portfolio/): living resume, case studies and work log
 
 ## 🎯 Currently
 AWS Solutions Architect Associate (SAA-C03) · ISA/IEC 62443 · Industrial AI (Bedrock + LangGraph)
